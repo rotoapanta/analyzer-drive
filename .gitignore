@@ -1,0 +1,6 @@
+.qodo/
+*.pyc
+__pycache__/
+*.log
+.env
+*copy*

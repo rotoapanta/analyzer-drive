@@ -1,0 +1,24 @@
+{
+    "manifest_version": 2,
+    "id": "analyzer-drive",
+    "name": "Analyzer Drive",
+    "version": "1.0.0",
+    "namespace": "AnalyzerDrive",
+    "description": "Vehicle telemetry dashboard",
+    "author": "rtoapanta",
+    "actions": {
+        "AnalyzerDrive": {
+            "class": "AnalyzerDrive",
+            "view": "analyzer.drive.view",
+            "layout": "layout.htmlpage"
+        }
+    },
+    "menu_pages": [
+        {
+            "name": "Analyzer Drive",
+            "action": "AnalyzerDrive",
+            "top_menu_title": "Monitoring",
+            "sort": 10
+        }
+    ]
+}
